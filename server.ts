@@ -72,4 +72,5 @@ async function startServer() {
 
 startServer().catch((error) => {
   console.error('💥 Fatal server startup error:', error);
-});
+}
+);
