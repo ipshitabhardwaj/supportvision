@@ -1,0 +1,11 @@
+{
+  "name": "SupportVision",
+  "description": "A browser-based real-time video customer support platform featuring secure support sessions, integrated live chat, connection monitoring, and comprehensive session histories.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
