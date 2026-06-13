@@ -12,6 +12,7 @@ interface VideoCallPageProps {
   onExit: () => void;
 }
 
+
 export default function VideoCallPage({ sessionId, user, onExit }: VideoCallPageProps) {
   const [messages, setMessages] = useState<Message[]>([]);
   const [session, setSession] = useState<Session | null>(null);
